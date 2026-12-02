@@ -16,8 +16,8 @@
         graphics.enable = true;
         nvidia = {
           open = true;
+          branch = "latest";
           modesetting.enable = true;
-          powerManagement.enable = false;
         };
         nvidia-container-toolkit.enable = true;
       };
