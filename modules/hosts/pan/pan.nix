@@ -24,6 +24,7 @@
     systemd.settings.Manager.CPUAffinity = "0-1";
     boot.kernelParams = [
       "isolcpus=domain,managed_irq,2-11"
+      "nohz_full=2-11"
       "irqaffinity=0-1"
       "kthread_cpus=0-1"
     ];
