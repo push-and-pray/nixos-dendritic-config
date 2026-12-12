@@ -2,6 +2,7 @@
   flake.nixosConfigurations.ares = inputs.nixpkgs.lib.nixosSystem {
     modules = [
       inputs.self.modules.nixos.ares
+      inputs.sops-nix.nixosModules.sops
     ];
   };
 
@@ -64,6 +65,8 @@
         openFirewall = true;
       };
 
+      sops.age.keyFile = "/home/julius/.config/sops/age/keys.txt";
+
       imports = with inputs.self.modules.nixos; [
         locale
         systemd-boot
@@ -83,6 +86,7 @@
         nix
         julius
         hyprsunset
+        syncthing-client
       ];
     };
 }

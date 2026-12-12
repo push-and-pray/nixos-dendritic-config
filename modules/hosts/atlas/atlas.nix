@@ -47,6 +47,7 @@
       beszel
       ntfy
       learnharness
+      syncthing-server
     ];
   };
 }

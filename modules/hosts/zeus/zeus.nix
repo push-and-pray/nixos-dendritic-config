@@ -2,6 +2,7 @@
   flake.nixosConfigurations.zeus = inputs.nixpkgs.lib.nixosSystem {
     modules = [
       inputs.self.modules.nixos.zeus
+      inputs.sops-nix.nixosModules.sops
     ];
   };
 
@@ -87,6 +88,8 @@
       hardware.i2c.enable = true;
       boot.zswap.enable = true;
 
+      sops.age.keyFile = "/home/julius/.config/sops/age/keys.txt";
+
       imports = with inputs.self.modules.nixos; [
         locale
         systemd-boot
@@ -105,6 +108,7 @@
         stylix
         nix
         julius
+        syncthing-client
       ];
     };
 }
