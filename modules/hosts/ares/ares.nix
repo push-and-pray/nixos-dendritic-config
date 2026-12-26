@@ -40,10 +40,6 @@
       };
 
       services = {
-        udev.packages = with pkgs; [
-          platformio-core.udev
-          openocd
-        ];
         power-profiles-daemon.enable = true;
         upower.enable = true;
       };

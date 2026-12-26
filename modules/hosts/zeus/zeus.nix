@@ -52,11 +52,6 @@
         ];
       };
 
-      services.udev.packages = with pkgs; [
-        platformio-core.udev
-        openocd
-      ];
-
       networking = {
         hostName = "zeus";
         interfaces = {
