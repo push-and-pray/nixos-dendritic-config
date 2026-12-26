@@ -25,7 +25,6 @@
         signal
         discord
         surfer
-        drawio
         kicad
         obsidian
         jellyfin-client
@@ -101,9 +100,6 @@
     };
     surfer = { pkgs, ... }: {
       home.packages = with pkgs; [ surfer ];
-    };
-    drawio = { pkgs, ... }: {
-      home.packages = with pkgs; [ drawio ];
     };
     obsidian = { pkgs, ... }: {
       home.packages = with pkgs; [ obsidian ];
