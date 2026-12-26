@@ -17,6 +17,7 @@ in
         "video"
         "i2c"
         "tss"
+        "dialout"
       ];
     };
 
